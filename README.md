@@ -1,6 +1,6 @@
 # Ingredi-AI
 
-AI-powered cooking assistant for CS311. Photograph ingredients, confirm what you have, get ranked recipe suggestions, and follow step-by-step cooking instructions.
+AI-powered cooking assistant. Photograph ingredients, confirm what you have, get ranked recipe suggestions, and follow step-by-step cooking instructions.
 
 Based on the Ingredi-AI high-fidelity prototype spec.
 
