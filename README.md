@@ -55,7 +55,3 @@ If the page does not load, allow incoming connections for Node or your terminal 
 npm run build
 npm run preview
 ```
-
-## Security note
-
-The API key is bundled in the client for this prototype. Use a backend proxy in production. Do not commit `.env`.
